@@ -1,0 +1,31 @@
+====================================================================
+  HOW TO MAKE "STOCKOUT BLINDSPOT AI" LIVE 24/7 FOR EVERYONE (FREE)
+====================================================================
+
+OPTION 1 (RECOMMENDED): Publish to your Hugging Face Space (1 minute)
+  Your Space gengar16/stockout-blindspot-ai is currently paused ONLY
+  because it is set to "docker" (CPU quota = 0 on new free accounts).
+  Switching it to "static" makes it LIVE 24/7 FREE with NO CPU limit!
+
+  Steps:
+    1. Open https://huggingface.co/settings/tokens
+    2. Click "+ Create new token" -> Type: "Write" -> Create -> Copy
+       (starts with hf_...)
+    3. Double-click  PUBLISH_LIVE_NOW.bat  in this folder.
+       (It auto-detects the token you copied, switches the Space to
+        static, removes old Docker files, verifies HTTP 200, and
+        updates "Stockout Blindspot AI.url" on your Desktop!)
+    4. Share this permanent link with anyone (works 24/7, no login):
+       https://gengar16-stockout-blindspot-ai.static.hf.space
+
+OPTION 2 (EVEN SIMPLER — NO TOKEN NEEDED): Netlify Drop (30 seconds)
+    1. Open https://app.netlify.com/drop
+    2. Drag and drop this ENTIRE folder onto the page:
+       "Stockout Blindspot AI - LIVE UPLOAD"
+    3. Netlify gives you an instant permanent public HTTPS link!
+
+MOBILE / DESKTOP "ADD TO HOME SCREEN":
+    Once opened in Chrome, Edge, or Safari, tap:
+      Menu / Share -> "Add to Home screen" / "Install app"
+    It installs with the custom Stockout Blindspot AI icon!
+====================================================================
