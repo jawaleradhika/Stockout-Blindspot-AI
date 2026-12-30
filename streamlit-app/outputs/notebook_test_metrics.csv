@@ -1,0 +1,7 @@
+Model,WAPE,MAE,RMSE,R2,Bias (pred/real)
+"LightGBM (tuned, final)",0.3134,0.354,0.5815,0.7771,0.9461
+Last 7-day average,0.3318,0.3747,0.6152,0.7505,0.9632
+Ridge (with history),0.3921,0.4429,1.3644,-0.2274,0.8447
+Same day last week,0.4154,0.4693,0.77,0.6091,0.9193
+Ridge (no history),0.6075,0.6862,1.2367,-0.0083,0.7773
+Guess the average,0.6477,0.7316,1.2399,-0.0136,0.8727
