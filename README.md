@@ -25,7 +25,7 @@ Stockout-Blindspot-AI/
 ├── notebooks/
 ├── deployment/
 └── README.md
-```
+
 
 ## Technologies Used
 
