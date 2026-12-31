@@ -5,7 +5,11 @@
 
 > Because an empty shelf doesn't mean empty demand.
 
----
+## 🔗 Project Links
+
+- **Live Website:** [Stockout Blindspot AI](https://frabjous-crepe-ed801e.netlify.app/)
+- **GitHub Repository:** [Stockout Blindspot AI](https://github.com/jawaleradhika/Stockout-Blindspot-AI)
+- **Dataset:** [FreshRetailNet-50K](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-LT)
 
 ## 🚀 Project Overview
 
